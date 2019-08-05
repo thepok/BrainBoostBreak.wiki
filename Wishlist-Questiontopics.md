@@ -1,4 +1,4 @@
 # Whislist Questiontopics
 
-## Usefull Linux Commands
-## Basic knowledge Entity Core
+1. Usefull Linux Commands
+2. Basic knowledge Entity Core
